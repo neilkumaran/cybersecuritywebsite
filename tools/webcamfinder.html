@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webcam Finder - Neil's ToolBox</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="css/webcamfinder.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📹</text></svg>">
+</head>
+<body>
+    <button id="darkModeToggle" class="dark-mode-toggle">
+        <span class="sun">☀️</span>
+        <span class="moon">🌙</span>
+    </button>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🛠️</span>
+                <span class="logo-text">Neil's ToolBox</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html#hero">Home</a></li>
+                <li><a href="../index.html#cia-triad">CIA Triad</a></li>
+                <li><a href="../index.html#data-states">Data States</a></li>
+                <li><a href="../index.html#authentication">Authentication</a></li>
+                <li><a href="../index.html#passwords">Passwords</a></li>
+                <li><a href="../index.html#threats">Threats</a></li>
+                <li><a href="../tools.html">Tools</a></li>
+                <li><a href="../index.html#sources">Sources</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="tools-hero">
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge fade-in">📹 Network Tool</div>
+            <h1 class="hero-title fade-in-up">Webcam Finder</h1>
+            <p class="hero-subtitle fade-in-up delay-1">Search for publicly accessible webcams and IP cameras on the internet.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="warning-container card-animate">
+                <div class="warning-icon-large">⚠️</div>
+                <h2 class="warning-title">Tool Restricted in Classroom</h2>
+                <div class="warning-message">
+                    <p><strong>Mrs. Alblas prohibits the use of this tool in the classroom.</strong></p>
+                    <p>This tool is designed to demonstrate how unsecured webcams and IP cameras can be discovered on the internet, which raises important privacy and security concerns.</p>
+                </div>
+                
+                <div class="warning-details">
+                    <div class="warning-detail-item">
+                        <span class="detail-icon">🚫</span>
+                        <div>
+                            <h3>Classroom Restriction</h3>
+                            <p>This tool is not available for use during class time as per instructor guidelines.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="warning-detail-item">
+                        <span class="detail-icon">🎓</span>
+                        <div>
+                            <h3>Educational Purpose Only</h3>
+                            <p>Understanding webcam security helps raise awareness about IoT device vulnerabilities and the importance of proper security configurations.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="warning-detail-item">
+                        <span class="detail-icon">🔒</span>
+                        <div>
+                            <h3>Privacy & Ethics</h3>
+                            <p>Accessing unauthorized webcams without permission is illegal and unethical. Always respect privacy and follow responsible disclosure practices.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="warning-detail-item">
+                        <span class="detail-icon">⚖️</span>
+                        <div>
+                            <h3>Legal Considerations</h3>
+                            <p>Unauthorized access to computer systems, including webcams, may violate laws such as the Computer Fraud and Abuse Act (CFAA).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="back-to-tools">
+                    <a href="../tools.html" class="btn btn-primary">← Back to Tools</a>
+                </div>
+            </div>
+
+            <!-- Info Section -->
+            <div class="info-section card-animate">
+                <div class="info-header">
+                    <span class="info-icon">ℹ️</span>
+                    <h3>Why Webcam Security Matters</h3>
+                </div>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>🔓 Common Vulnerabilities</h4>
+                        <ul>
+                            <li><strong>Default Credentials:</strong> Many webcams ship with default usernames and passwords that are never changed</li>
+                            <li><strong>Outdated Firmware:</strong> Unpatched security vulnerabilities leave devices exposed to exploitation</li>
+                            <li><strong>Poor Configuration:</strong> Devices exposed directly to the internet without proper firewall protection</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>🛡️ Best Practices</h4>
+                        <ul>
+                            <li><strong>Change Default Passwords:</strong> Always use strong, unique passwords for all IoT devices</li>
+                            <li><strong>Keep Firmware Updated:</strong> Regularly check for and install security updates</li>
+                            <li><strong>Use Network Segmentation:</strong> Place IoT devices on a separate network from personal computers</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🛠️</span>
+                        <span class="logo-text">Neil's Cybersecurity ToolBox</span>
+                    </div>
+                    <p>Learn digital security fundamentals through interactive tools and educational resources.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="../index.html#cia-triad">CIA Triad</a></li>
+                            <li><a href="../index.html#data-states">Data States</a></li>
+                            <li><a href="../index.html#authentication">Authentication</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Security Topics</h4>
+                        <ul>
+                            <li><a href="../index.html#passwords">Passwords</a></li>
+                            <li><a href="../index.html#threats">Threats</a></li>
+                            <li><a href="../tools.html">Tools</a></li>
+                            <li><a href="../index.html#sources">Sources</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Neil's Cybersecurity ToolBox. Educational project created for cybersecurity coursework.</p>
+                <p class="footer-note">Built with HTML, CSS, and JavaScript | Designed with assistance from GitHub Copilot</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

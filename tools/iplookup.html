@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP Address Lookup - Neil's ToolBox</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="css/iplookup.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
+</head>
+<body>
+    <button id="darkModeToggle" class="dark-mode-toggle">
+        <span class="sun">☀️</span>
+        <span class="moon">🌙</span>
+    </button>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🛠️</span>
+                <span class="logo-text">Neil's ToolBox</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html#hero">Home</a></li>
+                <li><a href="../index.html#cia-triad">CIA Triad</a></li>
+                <li><a href="../index.html#data-states">Data States</a></li>
+                <li><a href="../index.html#authentication">Authentication</a></li>
+                <li><a href="../index.html#passwords">Passwords</a></li>
+                <li><a href="../index.html#threats">Threats</a></li>
+                <li><a href="../tools.html">Tools</a></li>
+                <li><a href="../index.html#sources">Sources</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="tools-hero">
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge fade-in">🌐 Network Tool</div>
+            <h1 class="hero-title fade-in-up">IP Address Lookup</h1>
+            <p class="hero-subtitle fade-in-up delay-1">Discover geolocation information about any IP address including location, ISP, and more.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="tool-container">
+                <div class="tool-input-section card-animate">
+                    <h2>Lookup IP Address</h2>
+                    <p class="tool-description">Enter an IP address to view its geographic location and network information. All lookups are performed using free geolocation APIs.</p>
+                    
+                    <div class="input-group">
+                        <input 
+                            type="text" 
+                            id="ipInput" 
+                            class="text-input"
+                            placeholder="Enter IP address (e.g., 8.8.8.8)">
+                        <small class="input-hint">Enter a valid IPv4 or IPv6 address</small>
+                    </div>
+
+                    <div class="button-group">
+                        <button id="lookupBtn" class="btn btn-primary">
+                            🔍 Lookup IP Address
+                        </button>
+                        <button id="myIpBtn" class="btn btn-secondary">
+                            📍 Get My IP
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tool-results-section card-animate">
+                    <h2>IP Information</h2>
+                    
+                    <div id="resultContainer" style="display: none;">
+                        <div class="ip-results" id="ipInfo">
+                            <!-- Results will be inserted here by JavaScript -->
+                        </div>
+                    </div>
+
+                    <div id="placeholder" class="result-placeholder">
+                        <span class="placeholder-icon">🌐</span>
+                        <p>IP address information will appear here</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Info Section -->
+            <div class="info-section card-animate">
+                <div class="info-header">
+                    <span class="info-icon">ℹ️</span>
+                    <h3>About IP Address Lookup</h3>
+                </div>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>🌍 What You'll See</h4>
+                        <ul>
+                            <li><strong>Geolocation:</strong> IP addresses can be mapped to physical locations, though accuracy varies</li>
+                            <li><strong>ISP Information:</strong> Discover which Internet Service Provider owns and operates the IP address</li>
+                            <li><strong>Network Data:</strong> View organization, ASN (Autonomous System Number), and other technical details</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>⚖️ Privacy & Legal</h4>
+                        <ul>
+                            <li><strong>Privacy Note:</strong> VPNs and proxies can mask your real IP address and location</li>
+                            <li><strong>Legal Use:</strong> This tool is for educational purposes - respect privacy laws and terms of service</li>
+                            <li><strong>Accuracy:</strong> Geolocation data may not always be precise to your exact physical location</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🛠️</span>
+                        <span class="logo-text">Neil's Cybersecurity ToolBox</span>
+                    </div>
+                    <p>Learn digital security fundamentals through interactive tools and educational resources.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="../index.html#cia-triad">CIA Triad</a></li>
+                            <li><a href="../index.html#data-states">Data States</a></li>
+                            <li><a href="../index.html#authentication">Authentication</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Security Topics</h4>
+                        <ul>
+                            <li><a href="../index.html#passwords">Passwords</a></li>
+                            <li><a href="../index.html#threats">Threats</a></li>
+                            <li><a href="../tools.html">Tools</a></li>
+                            <li><a href="../index.html#sources">Sources</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Neil's Cybersecurity ToolBox. Educational project created for cybersecurity coursework.</p>
+                <p class="footer-note">Built with HTML, CSS, and JavaScript | Designed with assistance from GitHub Copilot</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script src="js/iplookup.js"></script>
+</body>
+</html>

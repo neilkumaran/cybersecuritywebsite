@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neil's Cybersecurity ToolBox | Learn Security Fundamentals</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button id="darkModeToggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+        <span class="sun">☀️</span>
+        <span class="moon">🌙</span>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🛠️</span>
+                <span class="logo-text">Neil's ToolBox</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#cia-triad">CIA Triad</a></li>
+                <li><a href="#data-states">Data States</a></li>
+                <li><a href="#authentication">Authentication</a></li>
+                <li><a href="#passwords">Passwords</a></li>
+                <li><a href="#threats">Threats</a></li>
+                <li><a href="tools.html">Tools</a></li>
+                <li><a href="#sources">Sources</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge fade-in">🔒 Your Guide to Digital Security</div>
+            <h1 class="hero-title fade-in-up">Neil's Cybersecurity ToolBox</h1>
+            <p class="hero-subtitle fade-in-up delay-1">
+                Learn essential cybersecurity fundamentals, from the CIA Triad to common threats and best practices.
+            </p>
+            <div class="hero-cta fade-in-up delay-2">
+                <a href="#cia-triad" class="btn btn-primary">Start Learning</a>
+                <a href="#sources" class="btn btn-secondary">View Sources</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CIA Triad Section -->
+    <section id="cia-triad" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Foundation</span>
+                <h2 class="section-title">The CIA Triad</h2>
+                <p class="section-description">
+                    The cornerstone of information security, representing three critical principles that guide security policies and practices.
+                </p>
+            </div>
+            <div class="cia-grid">
+                <div class="cia-card card-animate" data-color="confidentiality">
+                    <div class="card-icon">🔐</div>
+                    <h3>Confidentiality</h3>
+                    <p>
+                        Ensures that sensitive information is accessed only by authorized individuals. This principle protects data from unauthorized disclosure through encryption, access controls, and authentication mechanisms.
+                    </p>
+                    <div class="card-examples">
+                        <span class="example-tag">Encryption</span>
+                        <span class="example-tag">Access Control</span>
+                        <span class="example-tag">Data Classification</span>
+                    </div>
+                </div>
+                <div class="cia-card card-animate" data-color="integrity">
+                    <div class="card-icon">✓</div>
+                    <h3>Integrity</h3>
+                    <p>
+                        Guarantees that data remains accurate, complete, and unaltered during storage and transmission. Integrity ensures trust in information by preventing unauthorized modifications.
+                    </p>
+                    <div class="card-examples">
+                        <span class="example-tag">Hashing</span>
+                        <span class="example-tag">Digital Signatures</span>
+                        <span class="example-tag">Version Control</span>
+                    </div>
+                </div>
+                <div class="cia-card card-animate" data-color="availability">
+                    <div class="card-icon">⚡</div>
+                    <h3>Availability</h3>
+                    <p>
+                        Ensures that information and resources are accessible to authorized users when needed. This includes maintaining system uptime, redundancy, and disaster recovery capabilities.
+                    </p>
+                    <div class="card-examples">
+                        <span class="example-tag">Redundancy</span>
+                        <span class="example-tag">Backup Systems</span>
+                        <span class="example-tag">DDoS Protection</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data States Section -->
+    <section id="data-states" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Data Protection</span>
+                <h2 class="section-title">Three States of Data</h2>
+                <p class="section-description">
+                    Understanding data states is crucial for implementing comprehensive security measures throughout the data lifecycle.
+                </p>
+            </div>
+            <div class="data-states-container">
+                <div class="state-card card-animate">
+                    <div class="state-number">01</div>
+                    <div class="state-icon">💾</div>
+                    <h3>Data at Rest</h3>
+                    <p>
+                        Data stored on physical or virtual storage devices such as hard drives, databases, cloud storage, or backup systems. This data is not actively moving through networks.
+                    </p>
+                    <div class="state-protection">
+                        <h4>Protection Methods:</h4>
+                        <ul>
+                            <li>Full disk encryption (BitLocker, FileVault)</li>
+                            <li>Database encryption (TDE, field-level)</li>
+                            <li>Access control lists (ACLs)</li>
+                            <li>Secure storage environments</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="state-card card-animate">
+                    <div class="state-number">02</div>
+                    <div class="state-icon">📡</div>
+                    <h3>Data in Transit</h3>
+                    <p>
+                        Data actively moving from one location to another across networks, including the internet, private networks, or between devices. This is the most vulnerable state.
+                    </p>
+                    <div class="state-protection">
+                        <h4>Protection Methods:</h4>
+                        <ul>
+                            <li>TLS/SSL encryption for web traffic</li>
+                            <li>VPNs for secure connections</li>
+                            <li>Secure email protocols (S/MIME, PGP)</li>
+                            <li>HTTPS for web communications</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="state-card card-animate">
+                    <div class="state-number">03</div>
+                    <div class="state-icon">⚙️</div>
+                    <h3>Data in Use</h3>
+                    <p>
+                        Data actively being processed, accessed, or modified by applications and users. This includes data in RAM, CPU caches, or being displayed on screens.
+                    </p>
+                    <div class="state-protection">
+                        <h4>Protection Methods:</h4>
+                        <ul>
+                            <li>Application-level encryption</li>
+                            <li>Secure enclaves and trusted execution</li>
+                            <li>Memory encryption</li>
+                            <li>Screen privacy filters</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Authentication Section -->
+    <section id="authentication" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Identity Verification</span>
+                <h2 class="section-title">Types of Authentication</h2>
+                <p class="section-description">
+                    Authentication verifies user identity through various methods, often combined for enhanced security (Multi-Factor Authentication).
+                </p>
+            </div>
+            <div class="auth-grid">
+                <div class="auth-card card-animate">
+                    <div class="auth-header">
+                        <div class="auth-icon">🧠</div>
+                        <div class="auth-badge">Factor 1</div>
+                    </div>
+                    <h3>Something You Know</h3>
+                    <p>Knowledge-based authentication relies on information only the user should know.</p>
+                    <div class="auth-examples">
+                        <div class="auth-example">
+                            <strong>Passwords & PINs</strong>
+                            <span>Most common form of authentication</span>
+                        </div>
+                        <div class="auth-example">
+                            <strong>Security Questions</strong>
+                            <span>Backup verification method</span>
+                        </div>
+                        <div class="auth-example">
+                            <strong>Passphrases</strong>
+                            <span>Longer, memorable phrases</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="auth-card card-animate">
+                    <div class="auth-header">
+                        <div class="auth-icon">🔑</div>
+                        <div class="auth-badge">Factor 2</div>
+                    </div>
+                    <h3>Something You Have</h3>
+                    <p>Possession-based authentication requires physical or digital items unique to the user.</p>
+                    <div class="auth-examples">
+                        <div class="auth-example">
+                            <strong>Security Tokens</strong>
+                            <span>Hardware devices generating codes</span>
+                        </div>
+                        <div class="auth-example">
+                            <strong>Smart Cards</strong>
+                            <span>Physical cards with embedded chips</span>
+                        </div>
+                        <div class="auth-example">
+                            <strong>Mobile Apps</strong>
+                            <span>Authenticator apps (Google, Microsoft)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="auth-card card-animate">
+                    <div class="auth-header">
+                        <div class="auth-icon">👤</div>
+                        <div class="auth-badge">Factor 3</div>
+                    </div>
+                    <h3>Something You Are</h3>
+                    <p>Biometric authentication uses unique physical characteristics of the individual.</p>
+                    <div class="auth-examples">
+                        <div class="auth-example">
+                            <strong>Fingerprints</strong>
+                            <span>Most widely adopted biometric</span>
+                        </div>
+                        <div class="auth-example">
+                            <strong>Facial Recognition</strong>
+                            <span>Modern smartphone standard</span>
+                        </div>
+                        <div class="auth-example">
+                            <strong>Iris/Retina Scans</strong>
+                            <span>High-security environments</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mfa-callout card-animate">
+                <div class="mfa-icon">🛡️</div>
+                <div class="mfa-content">
+                    <h3>Multi-Factor Authentication (MFA)</h3>
+                    <p>
+                        Combining two or more authentication factors significantly increases security. Even if one factor is compromised, attackers still cannot gain access. MFA is considered a cybersecurity best practice and is required by many compliance standards.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Passwords Section -->
+    <section id="passwords" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Security Best Practices</span>
+                <h2 class="section-title">Password Security</h2>
+                <p class="section-description">
+                    Strong password practices are your first line of defense against unauthorized access and data breaches.
+                </p>
+            </div>
+            <div class="password-content">
+                <div class="password-dos-donts">
+                    <div class="do-card card-animate">
+                        <div class="card-header-custom">
+                            <span class="check-icon">✓</span>
+                            <h3>Best Practices</h3>
+                        </div>
+                        <ul class="practice-list">
+                            <li>
+                                <strong>Use 12+ characters</strong>
+                                <span>Longer passwords are exponentially harder to crack</span>
+                            </li>
+                            <li>
+                                <strong>Mix character types</strong>
+                                <span>Uppercase, lowercase, numbers, and symbols</span>
+                            </li>
+                            <li>
+                                <strong>Unique for each account</strong>
+                                <span>Prevent credential stuffing attacks</span>
+                            </li>
+                            <li>
+                                <strong>Use a password manager</strong>
+                                <span>Generate and store complex passwords securely</span>
+                            </li>
+                            <li>
+                                <strong>Enable MFA</strong>
+                                <span>Add an extra layer of security</span>
+                            </li>
+                            <li>
+                                <strong>Regular updates</strong>
+                                <span>Change passwords if breach suspected</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="dont-card card-animate">
+                        <div class="card-header-custom">
+                            <span class="x-icon">✗</span>
+                            <h3>Avoid These Mistakes</h3>
+                        </div>
+                        <ul class="practice-list">
+                            <li>
+                                <strong>Personal information</strong>
+                                <span>Names, birthdays, addresses are easily guessed</span>
+                            </li>
+                            <li>
+                                <strong>Common words or patterns</strong>
+                                <span>"Password123" or "qwerty" are instantly cracked</span>
+                            </li>
+                            <li>
+                                <strong>Reusing passwords</strong>
+                                <span>One breach compromises all accounts</span>
+                            </li>
+                            <li>
+                                <strong>Sharing passwords</strong>
+                                <span>Even with trusted individuals</span>
+                            </li>
+                            <li>
+                                <strong>Writing them down</strong>
+                                <span>Physical notes are security risks</span>
+                            </li>
+                            <li>
+                                <strong>Saving in browsers</strong>
+                                <span>Vulnerable if device is compromised</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="password-strength-demo card-animate">
+                    <h3>Password Strength Comparison</h3>
+                    <div class="strength-examples">
+                        <div class="strength-example weak">
+                            <div class="strength-header">
+                                <span class="strength-label">Weak</span>
+                                <span class="crack-time">Instantly cracked</span>
+                            </div>
+                            <code>password123</code>
+                            <div class="strength-bar"><div style="width: 15%;"></div></div>
+                        </div>
+                        <div class="strength-example medium">
+                            <div class="strength-header">
+                                <span class="strength-label">Medium</span>
+                                <span class="crack-time">~3 hours to crack</span>
+                            </div>
+                            <code>MyP@ssw0rd</code>
+                            <div class="strength-bar"><div style="width: 50%;"></div></div>
+                        </div>
+                        <div class="strength-example strong">
+                            <div class="strength-header">
+                                <span class="strength-label">Strong</span>
+                                <span class="crack-time">~34,000 years to crack</span>
+                            </div>
+                            <code>C0rrect-H0rse-B@ttery-St@ple!</code>
+                            <div class="strength-bar"><div style="width: 100%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Threats Section -->
+    <section id="threats" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Cyber Threats</span>
+                <h2 class="section-title">Common Security Threats</h2>
+                <p class="section-description">
+                    Understanding threats is essential for developing effective defense strategies. Here are the most prevalent cybersecurity threats facing organizations and individuals today.
+                </p>
+            </div>
+
+            <!-- Phishing -->
+            <div class="threat-section">
+                <div class="threat-main-card card-animate">
+                    <div class="threat-icon-large">🎣</div>
+                    <div class="threat-main-content">
+                        <h3>Phishing</h3>
+                        <p class="threat-definition">
+                            Phishing is a social engineering attack where cybercriminals impersonate legitimate organizations to trick victims into revealing sensitive information such as passwords, credit card numbers, or personal data. These attacks typically come through email, text messages (smishing), or phone calls (vishing).
+                        </p>
+                    </div>
+                </div>
+                <div class="threat-details-grid">
+                    <div class="threat-detail-card card-animate">
+                        <h4>🚨 Warning Signs</h4>
+                        <ul>
+                            <li>Urgent or threatening language</li>
+                            <li>Suspicious sender addresses</li>
+                            <li>Generic greetings ("Dear customer")</li>
+                            <li>Spelling and grammar errors</li>
+                            <li>Unexpected attachments or links</li>
+                            <li>Requests for sensitive information</li>
+                        </ul>
+                    </div>
+                    <div class="threat-detail-card card-animate">
+                        <h4>🛡️ Protection Methods</h4>
+                        <ul>
+                            <li>Verify sender authenticity</li>
+                            <li>Hover over links before clicking</li>
+                            <li>Use email filters and anti-phishing tools</li>
+                            <li>Enable MFA on all accounts</li>
+                            <li>Report suspicious messages</li>
+                            <li>Regular security awareness training</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Engineering -->
+            <div class="threat-section">
+                <div class="threat-main-card card-animate">
+                    <div class="threat-icon-large">🎭</div>
+                    <div class="threat-main-content">
+                        <h3>Social Engineering</h3>
+                        <p class="threat-definition">
+                            Social engineering exploits human psychology rather than technical vulnerabilities. Attackers manipulate people into breaking security procedures or divulging confidential information through deception, trust abuse, or emotional manipulation.
+                        </p>
+                    </div>
+                </div>
+                <div class="social-engineering-types">
+                    <div class="se-type-card card-animate">
+                        <div class="se-icon">👔</div>
+                        <h4>Pretexting</h4>
+                        <p>Attacker creates a fabricated scenario to obtain information. Example: impersonating IT support to request login credentials.</p>
+                    </div>
+                    <div class="se-type-card card-animate">
+                        <div class="se-icon">🎁</div>
+                        <h4>Baiting</h4>
+                        <p>Offering something enticing to lure victims. Example: infected USB drives labeled "Employee Salaries" left in parking lots.</p>
+                    </div>
+                    <div class="se-type-card card-animate">
+                        <div class="se-icon">🚪</div>
+                        <h4>Tailgating</h4>
+                        <p>Unauthorized physical access by following authorized personnel. Example: following employees through secure doors.</p>
+                    </div>
+                    <div class="se-type-card card-animate">
+                        <div class="se-icon">😰</div>
+                        <h4>Quid Pro Quo</h4>
+                        <p>Promising a benefit in exchange for information. Example: offering technical support in return for access credentials.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Threats -->
+            <div class="other-threats-grid">
+                <div class="threat-card card-animate">
+                    <div class="threat-icon">🦠</div>
+                    <h4>Malware</h4>
+                    <p>Malicious software including viruses, trojans, ransomware, and spyware designed to damage systems, steal data, or extort money.</p>
+                    <div class="threat-impact">Impact: Data loss, system damage, financial loss</div>
+                </div>
+                <div class="threat-card card-animate">
+                    <div class="threat-icon">🔓</div>
+                    <h4>Brute Force Attacks</h4>
+                    <p>Automated attempts to guess passwords or encryption keys through trial and error, testing millions of combinations.</p>
+                    <div class="threat-impact">Impact: Unauthorized access, account compromise</div>
+                </div>
+                <div class="threat-card card-animate">
+                    <div class="threat-icon">💥</div>
+                    <h4>DDoS Attacks</h4>
+                    <p>Distributed Denial of Service attacks overwhelm systems with traffic, making services unavailable to legitimate users.</p>
+                    <div class="threat-impact">Impact: Service disruption, revenue loss</div>
+                </div>
+                <div class="threat-card card-animate">
+                    <div class="threat-icon">🕵️</div>
+                    <h4>Man-in-the-Middle</h4>
+                    <p>Attackers intercept communications between two parties to eavesdrop or impersonate one of the parties.</p>
+                    <div class="threat-impact">Impact: Data interception, credential theft</div>
+                </div>
+                <div class="threat-card card-animate">
+                    <div class="threat-icon">💉</div>
+                    <h4>SQL Injection</h4>
+                    <p>Inserting malicious SQL code into application queries to access or manipulate database information.</p>
+                    <div class="threat-impact">Impact: Database breach, data manipulation</div>
+                </div>
+                <div class="threat-card card-animate">
+                    <div class="threat-icon">🎯</div>
+                    <h4>Zero-Day Exploits</h4>
+                    <p>Attacks targeting previously unknown vulnerabilities before developers can create patches.</p>
+                    <div class="threat-impact">Impact: Complete system compromise</div>
+                </div>
+                <div class="threat-card card-animate">
+                    <div class="threat-icon">📱</div>
+                    <h4>Mobile Threats</h4>
+                    <p>Malicious apps, insecure Wi-Fi networks, and device vulnerabilities targeting smartphones and tablets.</p>
+                    <div class="threat-impact">Impact: Data theft, device control</div>
+                </div>
+                <div class="threat-card card-animate">
+                    <div class="threat-icon">☁️</div>
+                    <h4>Cloud Vulnerabilities</h4>
+                    <p>Misconfigurations, inadequate access controls, and shared responsibility gaps in cloud environments.</p>
+                    <div class="threat-impact">Impact: Data breaches, compliance violations</div>
+                </div>
+                <div class="threat-card card-animate">
+                    <div class="threat-icon">🏠</div>
+                    <h4>Insider Threats</h4>
+                    <p>Security risks from employees, contractors, or partners with authorized access who abuse their privileges.</p>
+                    <div class="threat-impact">Impact: Data theft, sabotage</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Resources</span>
+                <h2 class="section-title">Cybersecurity Tools</h2>
+                <p class="section-description">
+                    Explore interactive tools, calculators, and resources to enhance your cybersecurity knowledge.
+                </p>
+            </div>
+            <a href="tools.html" class="tools-placeholder-link">
+                <div class="tools-placeholder card-animate">
+                    <div class="placeholder-icon">🔧</div>
+                    <h3>Explore Tools & Resources</h3>
+                    <p>Click to view our collection of cybersecurity tools, calculators, and interactive demos!</p>
+                    <span class="btn btn-primary" style="margin-top: 1.5rem; display: inline-block;">View Tools →</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Sources Section -->
+    <section id="sources" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">References</span>
+                <h2 class="section-title">Sources & Credits</h2>
+                <p class="section-description">
+                    This guide was built using information from reputable cybersecurity resources and industry best practices.
+                </p>
+            </div>
+            <div class="sources-content">
+                <div class="source-card card-animate">
+                    <h3>📚 Primary Educational Content</h3>
+                    <ul class="source-list">
+                        <li>
+                            <strong>Cyber.org</strong> - Course materials and slideshows covering cybersecurity fundamentals, CIA Triad, data protection, and threat awareness
+                        </li>
+                    </ul>
+                </div>
+                <div class="source-card card-animate">
+                    <h3>🔒 Industry Standards & Best Practices</h3>
+                    <ul class="source-list">
+                        <li>
+                            <strong>NIST (National Institute of Standards and Technology)</strong> - Cybersecurity Framework and guidelines
+                        </li>
+                        <li>
+                            <strong>OWASP (Open Web Application Security Project)</strong> - Security vulnerabilities and authentication best practices
+                        </li>
+                        <li>
+                            <strong>CISA (Cybersecurity & Infrastructure Security Agency)</strong> - Threat intelligence and security advisories
+                        </li>
+                    </ul>
+                </div>
+                <div class="source-card card-animate">
+                    <h3>🎨 Design & Development</h3>
+                    <ul class="source-list">
+                        <li>
+                            <strong>Website Design:</strong> Created with assistance from Claude Sonnet 4.5 (2025)
+                        </li>
+                        <li>
+                            <strong>Typography:</strong> Google Fonts - Space Grotesk & Inter font families
+                        </li>
+                        <li>
+                            <strong>Icons:</strong> Unicode emoji characters (no external image dependencies)
+                        </li>
+                        <li>
+                            <strong>Color Palette:</strong> Custom pastel color scheme designed for accessibility and modern aesthetics
+                        </li>
+                        <li>
+                            <strong>Technologies:</strong> HTML5, CSS3, Vanilla JavaScript (no frameworks)
+                        </li>
+                    </ul>
+                </div>
+                <div class="citation-note card-animate">
+                    <div class="citation-icon">ℹ️</div>
+                    <p>
+                        <strong>About This Guide:</strong> I created this website for a school assignment, I am a backend developer and I do not do frontend work. A large chunk of this website was generated by AI, and then me cleaning up a lot of its slop code that it tends to generate. It's a great starting point for structure and idea, but it's just a matter of fixing some of the bugs and obviously adding information to the website. Every tool on the website was written by me. No AI. I don't trust it.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">�️</span>
+                        <span class="logo-text">Neil's Cybersecurity ToolBox</span>
+                    </div>
+                    <p>Learn digital security fundamentals</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#cia-triad">CIA Triad</a></li>
+                            <li><a href="#data-states">Data States</a></li>
+                            <li><a href="#authentication">Authentication</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Security Topics</h4>
+                        <ul>
+                            <li><a href="#passwords">Passwords</a></li>
+                            <li><a href="#threats">Threats</a></li>
+                            <li><a href="tools.html">Tools</a></li>
+                            <li><a href="#sources">Sources</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Neil's Cybersecurity ToolBox. Educational project created for cybersecurity coursework.</p>
+                <p class="footer-note">Built with HTML, CSS, and JavaScript | Designed with assistance from GitHub Copilot</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

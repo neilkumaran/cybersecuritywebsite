@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tools | Neil's Cybersecurity ToolBox</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button id="darkModeToggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+        <span class="sun">☀️</span>
+        <span class="moon">🌙</span>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🛠️</span>
+                <span class="logo-text">Neil's ToolBox</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#hero">Home</a></li>
+                <li><a href="index.html#cia-triad">CIA Triad</a></li>
+                <li><a href="index.html#data-states">Data States</a></li>
+                <li><a href="index.html#authentication">Authentication</a></li>
+                <li><a href="index.html#passwords">Passwords</a></li>
+                <li><a href="index.html#threats">Threats</a></li>
+                <li><a href="tools.html" class="active">Tools</a></li>
+                <li><a href="index.html#sources">Sources</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Tools Hero Section -->
+    <section class="tools-hero">
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge fade-in">🔧 Interactive Resources</div>
+            <h1 class="hero-title fade-in-up">Cybersecurity Tools</h1>
+            <p class="hero-subtitle fade-in-up delay-1">
+                Explore interactive tools, calculators, and resources to enhance your cybersecurity knowledge.
+            </p>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Interactive Tools</span>
+                <h2 class="section-title">Cybersecurity Tools</h2>
+                <p class="section-description">
+                    Hands-on tools to explore cybersecurity concepts, test security, and learn by doing.
+                </p>
+            </div>
+
+            <div class="tools-grid">
+                <a href="tools/passwordstrengthcheck.html" class="tool-card card-animate available" style="text-decoration: none; color: inherit;">
+                    <div class="tool-icon">🔐</div>
+                    <h3>Password Strength Checker</h3>
+                    <p>Test your password strength in real-time with instant feedback and suggestions.</p>
+                    <span class="tool-status available">Launch Tool →</span>
+                </a>
+
+                <a href="tools/hashgenerator.html" class="tool-card card-animate available" style="text-decoration: none; color: inherit;">
+                    <div class="tool-icon">🔢</div>
+                    <h3>Hash Generator</h3>
+                    <p>Generate MD5, SHA-1, SHA-256, and other cryptographic hashes for text or files.</p>
+                    <span class="tool-status available">Launch Tool →</span>
+                </a>
+
+                <a href="tools/encryptiontool.html" class="tool-card card-animate available" style="text-decoration: none; color: inherit;">
+                    <div class="tool-icon">🔑</div>
+                    <h3>Encryption Tool</h3>
+                    <p>Encrypt and decrypt text using AES-256 encryption for secure communication.</p>
+                    <span class="tool-status available">Launch Tool →</span>
+                </a>
+
+                <a href="tools/iplookup.html" class="tool-card card-animate available" style="text-decoration: none; color: inherit;">
+                    <div class="tool-icon">🌐</div>
+                    <h3>IP Address Lookup</h3>
+                    <p>Get detailed information about any IP address including location and ISP data.</p>
+                    <span class="tool-status available">Launch Tool →</span>
+                </a>
+
+                <div class="tool-card card-animate available">
+                    <div class="tool-icon">📷</div>
+                    <h3>Insecure Webcam Finder</h3>
+                    <p>Educational tool to discover publicly accessible webcams and learn about IoT security.</p>
+                    <span class="tool-status available">Available</span>
+                </div>
+
+                <div class="tool-card card-animate available">
+                    <div class="tool-icon">🔍</div>
+                    <h3>Port Scanner</h3>
+                    <p>Educational port scanner to understand network security and open ports.</p>
+                    <span class="tool-status available">Available</span>
+                </div>
+
+                <div class="tool-card card-animate available">
+                    <div class="tool-icon">🎲</div>
+                    <h3>Password Generator</h3>
+                    <p>Generate secure random passwords with customizable length and character sets.</p>
+                    <span class="tool-status available">Available</span>
+                </div>
+
+                <div class="tool-card card-animate available">
+                    <div class="tool-icon">🔄</div>
+                    <h3>Base64 Encoder/Decoder</h3>
+                    <p>Encode and decode text or files using Base64 encoding.</p>
+                    <span class="tool-status available">Available</span>
+                </div>
+
+                <div class="tool-card card-animate available">
+                    <div class="tool-icon">📡</div>
+                    <h3>Ping Tool</h3>
+                    <p>Test network connectivity and measure response times to any host or IP address.</p>
+                    <span class="tool-status available">Available</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="cta-card card-animate">
+                <div class="cta-icon">⚠️</div>
+                <h2>Educational Use Only</h2>
+                <p>These tools are designed for educational purposes to help you learn about cybersecurity concepts. Always use responsibly and ethically. Never use these tools on systems you don't own or have explicit permission to test.</p>
+                <a href="index.html#hero" class="btn btn-primary">Back to Home</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🛠️</span>
+                        <span class="logo-text">Neil's Cybersecurity ToolBox</span>
+                    </div>
+                    <p>Learn digital security fundamentals</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html#cia-triad">CIA Triad</a></li>
+                            <li><a href="index.html#data-states">Data States</a></li>
+                            <li><a href="index.html#authentication">Authentication</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Security Topics</h4>
+                        <ul>
+                            <li><a href="index.html#passwords">Passwords</a></li>
+                            <li><a href="index.html#threats">Threats</a></li>
+                            <li><a href="tools.html">Tools</a></li>
+                            <li><a href="index.html#sources">Sources</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Neil's Cybersecurity ToolBox. Educational project created for cybersecurity coursework.</p>
+                <p class="footer-note">Built with HTML, CSS, and JavaScript | Designed with assistance from GitHub Copilot</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
